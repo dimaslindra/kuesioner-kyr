@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Halaman Kuesioner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #4f46e5, #06b6d4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #1f2937;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1100px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 28px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+        }
+
+        .content {
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .badge {
+            display: inline-block;
+            width: fit-content;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 46px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #4b5563;
+            margin-bottom: 32px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            padding: 15px 26px;
+            border-radius: 14px;
+            font-size: 16px;
+            font-weight: 700;
+            transition: 0.3s ease;
+        }
+
+        .btn-primary {
+            background: #4f46e5;
+            color: white;
+            box-shadow: 0 12px 25px rgba(79, 70, 229, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: #4338ca;
+            transform: translateY(-3px);
+        }
+
+        .btn-secondary {
+            background: #f3f4f6;
+            color: #374151;
+        }
+
+        .btn-secondary:hover {
+            background: #e5e7eb;
+        }
+
+        .illustration {
+            background: linear-gradient(160deg, #eef2ff, #cffafe);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            position: relative;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 360px;
+            background: white;
+            border-radius: 24px;
+            padding: 28px;
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.16);
+        }
+
+        .card h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #111827;
+        }
+
+        .question {
+            margin-bottom: 18px;
+        }
+
+        .question span {
+            display: block;
+            height: 12px;
+            border-radius: 999px;
+            background: #e5e7eb;
+            margin-bottom: 10px;
+        }
+
+        .question span:nth-child(1) {
+            width: 85%;
+        }
+
+        .question span:nth-child(2) {
+            width: 65%;
+        }
+
+        .option {
+            height: 42px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+
+        .option.active {
+            border-color: #4f46e5;
+            background: #eef2ff;
+        }
+
+        .progress {
+            margin-top: 22px;
+            height: 10px;
+            background: #e5e7eb;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .progress div {
+            width: 70%;
+            height: 100%;
+            background: linear-gradient(90deg, #4f46e5, #06b6d4);
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 14px;
+                align-items: flex-start;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+                border-radius: 22px;
+            }
+
+            .content {
+                padding: 36px 24px;
+                text-align: center;
+                align-items: center;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+
+            .button-group {
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+
+            .illustration {
+                padding: 28px 20px 36px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            h1 {
+                font-size: 29px;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <section class="content">
+            <div class="badge">Kuesioner</div>
+            <h1>Versi Anak IT_DL</h1>
+            <p>
+                Luangkan beberapa menit untuk mengisi kuesioner ini. Masukan Anda sangat berarti untuk meningkatkan
+                kualitas layanan kami.
+            </p>
+
+            <div class="button-group">
+                <a href="foto.html" class="btn btn-primary">Isi Kuesioner</a>
+                <a href="#" class="btn btn-secondary">Pelajari Dulu</a>
+            </div>
+        </section>
+
+        <section class="illustration">
+            <div class="card">
+                <h2>Kuesioner Singkat</h2>
+
+                <div class="question">
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="option active"></div>
+                <div class="option"></div>
+                <div class="option"></div>
+
+                <div class="progress">
+                    <div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
